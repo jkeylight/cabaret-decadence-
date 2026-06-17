@@ -1,0 +1,86 @@
+@use 'variables' as *;
+
+// === TYPOGRAPHY SYSTEM ===
+
+body {
+  font-family: $font-editorial;
+  font-weight: 400;
+  color: $ivory;
+  background: $black;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Display Type — Canela equivalent
+.title-line,
+.star-name,
+.mirror-title,
+.dance-title {
+  font-family: $font-display;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 0.95;
+}
+
+// Editorial Type — Editorial New equivalent
+.star-myth,
+.opening-narrative,
+.curtain-narrative,
+.letter-content,
+.press-quote p {
+  font-family: $font-editorial;
+  font-weight: 400;
+  line-height: 1.7;
+  font-style: italic;
+}
+
+// System Type — JetBrains Mono
+.ticket-label,
+.ticket-date,
+.chapter-indicator,
+.record-label,
+.record-number,
+.relics-label,
+.mirror-label,
+.press-label,
+.performance-label,
+.backstage-label,
+.campaign-label,
+.editorial-label,
+.runway-label,
+.opening-time,
+.dance-label,
+.correspondence-label,
+.representation-label,
+.detail-label,
+.poster-category,
+.spread-magazine,
+.relic-detail {
+  font-family: $font-system;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+// === SCALES ===
+
+.hero-text {
+  font-size: $hero-size;
+}
+
+.section-title {
+  font-size: $section-title-size;
+}
+
+.narrative-text {
+  font-size: $narrative-size;
+}
+
+.detail-text {
+  font-size: $detail-size;
+}
+
+.meta-text {
+  font-size: $meta-size;
+}

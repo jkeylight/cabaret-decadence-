@@ -1,0 +1,207 @@
+@use 'variables' as *;
+
+// === RESET ===
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+  background: $black;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+// === SECTION BASE ===
+.section {
+  position: relative;
+  min-height: 100vh;
+  padding: $section-padding $gutter;
+  overflow: visible;
+}
+
+// === CURSOR ===
+.cursor {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  border: 1px solid $gold;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: $z-cursor;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s $ease-smooth, height 0.3s $ease-smooth, border-color 0.3s;
+  mix-blend-mode: difference;
+
+  &.cursor--hover {
+    width: 60px;
+    height: 60px;
+    border-color: $ivory;
+  }
+}
+
+// === LOADING SCREEN ===
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  background: $black;
+  z-index: $z-loading;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-ticket {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.ticket-border {
+  border: 1px solid $gold-muted;
+  padding: 40px 60px;
+  position: relative;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 1px solid $gold-muted;
+  }
+
+  &::before {
+    top: -10px;
+    left: -10px;
+    border-right: none;
+    border-bottom: none;
+  }
+
+  &::after {
+    bottom: -10px;
+    right: -10px;
+    border-left: none;
+    border-top: none;
+  }
+}
+
+.ticket-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.ticket-label {
+  font-size: $meta-size;
+  color: $gold;
+  letter-spacing: 0.3em;
+}
+
+.ticket-title {
+  font-family: $font-display;
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  font-weight: 300;
+  color: $ivory;
+  letter-spacing: 0.1em;
+}
+
+.ticket-date {
+  font-size: $meta-size;
+  color: $ivory-muted;
+  letter-spacing: 0.2em;
+}
+
+.ticket-stamp {
+  font-family: $font-system;
+  font-size: $meta-size;
+  color: $burgundy;
+  border: 2px solid $burgundy;
+  padding: 4px 16px;
+  letter-spacing: 0.3em;
+  transform: rotate(-5deg);
+  margin-top: 8px;
+  opacity: 0;
+}
+
+// === CHAPTER NAV ===
+.chapter-nav {
+  position: fixed;
+  right: $gutter;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: $z-nav;
+  opacity: 0;
+  transition: opacity 0.6s $ease-smooth;
+}
+
+.chapter-nav.visible {
+  opacity: 1;
+}
+
+.chapter-indicator {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: $gold-muted;
+}
+
+.chapter-number {
+  font-size: 1rem;
+  color: $gold;
+}
+
+.chapter-divider {
+  font-size: 0.7rem;
+  opacity: 0.5;
+}
+
+.chapter-total {
+  font-size: 0.7rem;
+  opacity: 0.5;
+}
+
+// === IMAGE FRAMES ===
+.image-frame {
+  overflow: hidden;
+  position: relative;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.1);
+    transition: transform 1.5s $ease-luxury;
+  }
+
+  &.image-frame--portrait {
+    aspect-ratio: 3/4;
+  }
+}
+
+// === RESPONSIVE ===
+@media (max-width: 768px) {
+  .section {
+    padding: clamp(60px, 10vh, 160px) $gutter;
+  }
+
+  .cursor {
+    display: none;
+  }
+
+  .chapter-nav {
+    right: 12px;
+  }
+}

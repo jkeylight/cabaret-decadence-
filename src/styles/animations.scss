@@ -1,0 +1,147 @@
+@use 'variables' as *;
+
+// === REVEAL ANIMATIONS ===
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(40px);
+  position: relative;
+  z-index: 1;
+  transition: opacity $duration-slow $ease-luxury, transform $duration-slow $ease-luxury;
+
+  &.revealed {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+[data-split] {
+  overflow: hidden;
+
+  .char {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
+
+// === PARALLAX ===
+[data-parallax] {
+  will-change: transform;
+}
+
+// === CURTAIN ===
+.curtain {
+  position: fixed;
+  top: 0;
+  width: 50%;
+  height: 100vh;
+  z-index: $z-curtain;
+  will-change: transform;
+
+  &--left {
+    left: 0;
+    background: linear-gradient(135deg, $burgundy-deep 0%, $burgundy 50%, $black-deep 100%);
+    transform-origin: left center;
+  }
+
+  &--right {
+    right: 0;
+    background: linear-gradient(225deg, $burgundy-deep 0%, $burgundy 50%, $black-deep 100%);
+    transform-origin: right center;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 2px,
+      rgba(0, 0, 0, 0.1) 2px,
+      rgba(0, 0, 0, 0.1) 4px
+    );
+  }
+}
+
+// === SECTION TRANSITIONS ===
+.section--opening {
+  background: $black;
+}
+
+.section--star {
+  background: linear-gradient(180deg, $black 0%, $black-deep 100%);
+}
+
+.section--record {
+  background: $black-deep;
+}
+
+.section--runway {
+  background: linear-gradient(180deg, $black-deep 0%, $black 50%, $black-deep 100%);
+}
+
+.section--campaign {
+  background: $black;
+}
+
+.section--editorial {
+  background: linear-gradient(180deg, $black 0%, $black-deep 100%);
+}
+
+.section--press {
+  background: $black-deep;
+}
+
+.section--performance {
+  background: $black;
+  background: radial-gradient(ellipse at center, rgba($burgundy, 0.1) 0%, $black 70%);
+}
+
+.section--backstage {
+  background: linear-gradient(180deg, $black 0%, $black-deep 100%);
+}
+
+.section--relics {
+  background: $black-deep;
+}
+
+.section--mirror {
+  background: $black;
+  background: radial-gradient(ellipse at center, rgba($gold, 0.05) 0%, $black 70%);
+}
+
+.section--correspondence {
+  background: linear-gradient(180deg, $black-deep 0%, $black 100%);
+}
+
+.section--dance {
+  background: $black;
+  background: radial-gradient(ellipse at center, rgba($burgundy, 0.15) 0%, $black 70%);
+}
+
+.section--representation {
+  background: $black-deep;
+}
+
+.section--curtain-end {
+  background: linear-gradient(180deg, $black 0%, $black-deep 50%, #131313 100%);
+}
+
+// === GOLD ACCENTS ===
+.gold-line {
+  width: 60px;
+  height: 1px;
+  background: $gold;
+  opacity: 0.6;
+}
+
+.gold-dot {
+  width: 6px;
+  height: 6px;
+  background: $gold;
+  border-radius: 50%;
+}

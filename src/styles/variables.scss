@@ -1,0 +1,53 @@
+// CABARET DÉCADENCE — Design Tokens
+
+// === COLORS ===
+$black: #050505;
+$black-deep: #020202;
+$ivory: #F2E9DC;
+$ivory-muted: #D4C9B8;
+$gold: #C5A45B;
+$gold-muted: #9E8445;
+$burgundy: #59111A;
+$burgundy-deep: #3D0C12;
+$smoke: #6D5940;
+$smoke-light: rgba(109, 89, 64, 0.3);
+
+// === DISTRIBUTION ===
+// Black 55% | Ivory 20% | Gold 15% | Burgundy 10%
+
+// === TYPOGRAPHY ===
+$font-display: 'Cormorant Garamond', Georgia, serif;
+$font-editorial: 'EB Garamond', Georgia, serif;
+$font-system: 'JetBrains Mono', monospace;
+
+// === SCALE ===
+$hero-size: clamp(4rem, 12vw, 14rem);
+$section-title-size: clamp(2rem, 5vw, 5rem);
+$narrative-size: clamp(1rem, 1.5vw, 1.5rem);
+$detail-size: clamp(0.75rem, 0.9vw, 0.875rem);
+$meta-size: clamp(0.65rem, 0.75vw, 0.8rem);
+
+// === SPACING ===
+$section-padding: clamp(120px, 15vh, 320px);
+$grid-gap: clamp(20px, 3vw, 60px);
+$content-max: 1400px;
+$content-narrow: 900px;
+
+// === GRID ===
+$columns: 12;
+$gutter: clamp(16px, 2vw, 32px);
+
+// === MOTION ===
+$ease-luxury: cubic-bezier(0.16, 1, 0.3, 1);
+$ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+$ease-dramatic: cubic-bezier(0.77, 0, 0.175, 1);
+$duration-slow: 1.2s;
+$duration-medium: 0.8s;
+$duration-fast: 0.4s;
+
+// === Z-INDEX ===
+$z-cursor: 9999;
+$z-nav: 1000;
+$z-loading: 2000;
+$z-curtain: 500;
+$z-content: 10;
