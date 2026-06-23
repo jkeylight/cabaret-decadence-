@@ -1,0 +1,101 @@
+NEW MASTER MODEL DNA (CABARET DÉCADENCE™ EXCLUSIVE)
+Attribute	Specification
+Identity	Sigrid Lindqvist – Legendary Cabaret & Couture Icon
+Face Energy	Marlene Dietrich × Cate Blanchett (Weimar elegance, sharp structure, mysterious depth, intellectual sensuality, androgynous edge)
+Age Appearance	30
+Face Shape	Angular, razor-sharp cheekbones, strong jawline, defined chin, slightly hollowed cheeks
+Eyes	Deep, heavy-lidded dark blue-grey (hypnotic, melancholic, looks beyond the frame, never directly pleading)
+Hair	Platinum blonde, deep side part, soft sculptural finger waves (1920s Weimar/old-Hollywood), luxury texture, chin-to-shoulder length
+Skin	Porcelain, cool-toned, glowing in candlelight, editorial realism, natural texture
+Body	5'10", slender yet angular, long limbs, expressive posture, elegant elongation
+Expression	Mysterious, introspective, composed, melancholic, unforgettable. Never smiling.
+Wardrobe Rule	VARIES PER CONCEPT. Cabaret Weimar high-fashion (velvet, silk, feathers, fringe, bias-cut satin, sequins, tuxedo tailoring, opera coats, sheer chiffon, liquid metallics). Never repeat an outfit.
+Visual Identity	Crushed blacks, warm golds, film grain, low-saturation reds, practical light (chandeliers, mirror bulbs, candles), smoke, rain, reflections.
+
+
+# CABARET DÉCADENCE™
+# IMAGE-PROMPTS-CABARET-01.md (BATCH 1 – IMAGES 01 TO 11)
+
+PROJECT: SIGRID LINDQVIST
+VERSION: 2.0 (MODEL DNA + WARDROBE VARIETY FIX)
+
+---
+
+# IMAGE PRODUCTION MANIFESTO
+These are not fashion photographs. These are memories.
+Every image should feel discovered. Not staged. Not commercial.
+The viewer should believe the photograph existed before the website.
+
+---
+
+## ⚠️ CRITICAL NOTES ⚠️
+1. **STRICTLY ANALOGUE FILM AESTHETIC** – crushed blacks, warm golds, film grain, low-saturation reds.
+2. **NO SMILING** – Sigrid Lindqvist never smiles for the camera.
+3. **NO MODERN TECHNOLOGY** – no phones, no digital screens, no modern cars (pre-1960 only).
+4. **NO INFLUENCER POSES** – no selfies, no obvious fashion poses.
+
+---
+
+# MASTER MODEL DNA (EXCLUSIVE TO SIGRID LINDQVIST)
+
+Identity: Sigrid Lindqvist – Legendary Cabaret & Couture Icon
+Face Energy: Marlene Dietrich × Cate Blanchett (Weimar elegance, sharp structure, mysterious depth, intellectual sensuality, androgynous edge)
+Age Appearance: 30
+Face Shape: Angular, razor-sharp cheekbones, strong jawline, defined chin, slightly hollowed cheeks.
+Eyes: Deep, heavy-lidded dark blue-grey (hypnotic, melancholic, looks beyond the frame).
+Hair: Platinum blonde, deep side part, soft sculptural finger waves (1920s Weimar/old-Hollywood), luxury texture, chin-to-shoulder length.
+Skin: Porcelain, cool-toned, glowing in candlelight, editorial realism, natural texture.
+Body: 5'10", slender yet angular, long limbs, expressive posture, elegant elongation.
+Expression: Mysterious, introspective, composed, melancholic, unforgettable. Never smiling.
+Wardrobe Rule: VARIES PER CONCEPT. Cabaret Weimar high-fashion only (velvet, silk, feathers, fringe, bias-cut satin, sequins, tuxedo tailoring, opera coats, sheer chiffon, liquid metallics). Never repeat an outfit.
+
+Visual Identity: Crushed blacks, warm golds, film grain, low-saturation reds, practical light (chandeliers, mirror bulbs, candles), smoke, rain, reflections.
+
+---
+
+CONTINUITY RULE: Every image must depict the exact same woman (Sigrid Lindqvist).
+No face variation. No hairstyle variation. No age variation. No body variation. No ethnicity variation.
+
+---
+
+MASTER NEGATIVE PROMPT:
+different woman, different face, different hair, smiling, laughing, modern technology, smartphone, influencer pose, selfie, streetwear, neon cyberpunk, fast fashion, generic studio, anime, illustration, painting, cartoon, cgi, 3d render, plastic skin, beauty filter, watermark, text, logo, low resolution, blurry image, duplicate subject, multiple people, extra fingers, extra limbs, ai artifacts, **same outfit, repetitive clothing,**
+
+---
+
+# IMAGE 01: OPENING NIGHT (Exterior)
+A legendary Paris cabaret illuminated beneath midnight rain, golden theatre lights reflecting on wet cobblestones, luxury automobiles arriving, mysterious guests entering through velvet-lined doors. **Sigrid stands beneath the marquee, wearing a full-length black velvet opera coat with a dramatic faux-ostrich feather collar, cinched at the waist with a gold chain belt.** Cinematic fashion editorial, 85mm photography, Vogue Italia quality.
+
+# IMAGE 02: OPENING NIGHT (Marquee)
+Massive theatre marquee glowing against the night sky, elegant crowd gathering beneath chandeliers visible through windows. **Sigrid is glimpsed through the crowd, wearing a shimmering champagne-coloured silk bias-cut slip dress with delicate beaded fringe at the hem, a matching long silk scarf trailing behind her.** Luxury nightlife fantasy.
+
+# IMAGE 03: OPENING NIGHT (Curtains)
+Red velvet curtains partially opened revealing a luminous stage beyond, anticipation frozen in time. **Sigrid stands in the wings, wearing a severe black tuxedo jacket (worn bare-chested) with wide satin peak lapels, paired with high-waisted black wool trousers and suspenders.** Luxury theatre atmosphere.
+
+# IMAGE 04: OPENING NIGHT (Arrival)
+Sigrid Lindqvist arriving alone beneath a glowing entrance canopy, rain reflections. **She wears a stunning, floor-length white silk satin gown with a dramatic cowl back, a single gold Art Deco brooch at the hip.** Unforgettable presence, fashion storytelling.
+
+# IMAGE 05: THE STAR (Booth)
+Editorial portrait of Sigrid Lindqvist seated inside a velvet booth, champagne reflections across her face. **She wears a decadent, deep-burgundy velvet blazer with rolled sleeves over a simple black silk camisole, paired with high-rise black wool trousers.** Cinematic beauty, sophisticated luxury.
+
+# IMAGE 06: THE STAR (Close-Up)
+Close-up portrait illuminated by mirror bulbs, timeless elegance. **She wears a heavy, black cashmere turtleneck, the high collar framing her angular jaw and platinum waves.** Mysterious expression, fashion editorial masterpiece.
+
+# IMAGE 07: THE STAR (Balcony)
+Standing alone in a grand theatre balcony overlooking an empty stage. **She wears a flowing, gunmetal-grey crepe gown with a dramatic asymmetrical cape sleeve that cascades over one shoulder.** Dramatic luxury atmosphere.
+
+# IMAGE 08: THE STAR (Gold Architecture)
+Black velvet couture against gold theatre architecture. **She wears a structured, off-the-shoulder gown in matte black faille with a dramatic peplum waist and a floor-length train.** High-fashion portrait, European sophistication.
+
+# IMAGE 09: RUNWAY ARCHIVE (Paris)
+Paris runway inspired editorial, architectural couture, powerful walk beneath dramatic lighting. **She wears a razor-sharp, double-breasted ivory wool blazer-dress with exaggerated shoulder pads, cinched with a thin black leather belt, walking with fierce momentum.**
+
+# IMAGE 10: RUNWAY ARCHIVE (Motion Blur)
+Luxury runway moment with cinematic movement blur. **She wears a fluid, liquid-gold sequin column dress with a plunging neckline, the sequins catching the runway lights like moving water.** Fashion week atmosphere.
+
+# IMAGE 11: RUNWAY ARCHIVE (Backstage)
+Backstage runway anticipation, designers and stylists moving through shadows. **She wears a deconstructed, oversized charcoal knit cardigan (worn as a dress) over sheer black tights, her platinum waves slightly disheveled, holding a pair of stilettos.**
+
+---
+END OF FILE 1
+

@@ -1,0 +1,81 @@
+# CABARET DÉCADENCE™
+# IMAGE-PROMPTS-CABARET-03.md (BATCH 3 – IMAGES 23 TO 33)
+
+PROJECT: SIGRID LINDQVIST
+VERSION: 2.0 (MODEL DNA + WARDROBE VARIETY FIX)
+
+---
+
+# IMAGE PRODUCTION MANIFESTO
+These are memories. Every image should feel discovered. Not staged.
+
+---
+
+## ⚠️ CRITICAL NOTES ⚠️
+1. **STRICTLY ANALOGUE FILM AESTHETIC** – crushed blacks, warm golds, film grain.
+2. **NO SMILING** – Sigrid Lindqvist never smiles for the camera.
+3. **NO MODERN TECHNOLOGY** – no phones, no digital screens.
+
+---
+
+# MASTER MODEL DNA (EXCLUSIVE TO SIGRID LINDQVIST)
+
+Identity: Sigrid Lindqvist – Legendary Cabaret & Couture Icon
+Face Energy: Marlene Dietrich × Cate Blanchett (Weimar elegance, sharp structure, mysterious depth)
+Age Appearance: 30
+Face Shape: Angular, razor-sharp cheekbones, strong jawline.
+Eyes: Deep, heavy-lidded dark blue-grey (hypnotic, melancholic).
+Hair: Platinum blonde, deep side part, soft sculptural finger waves.
+Skin: Porcelain, cool-toned, glowing in candlelight.
+Body: 5'10", slender, angular, long limbs.
+Expression: Mysterious, introspective, composed, melancholic. Never smiling.
+Wardrobe Rule: VARIES PER CONCEPT. Cabaret Weimar high-fashion. Never repeat an outfit.
+
+Visual Identity: Crushed blacks, warm golds, film grain, practical light, smoke, rain.
+
+---
+
+CONTINUITY RULE: Exact same woman (Sigrid Lindqvist). No variation.
+
+---
+
+MASTER NEGATIVE PROMPT:
+different woman, different face, different hair, smiling, laughing, modern technology, smartphone, influencer pose, selfie, streetwear, neon cyberpunk, fast fashion, generic studio, anime, illustration, painting, cartoon, cgi, 3d render, plastic skin, beauty filter, watermark, text, logo, low resolution, blurry image, duplicate subject, multiple people, extra fingers, extra limbs, ai artifacts, **same outfit, repetitive clothing,**
+
+---
+
+# IMAGE 23: EDITORIAL ARCHIVE (Black & Gold)
+Black and gold editorial fashion narrative inspired by old Paris. **She wears an opulent, gold-brocade corseted bodice over a floor-length black tulle skirt, with long black gloves reaching above the elbow.**
+
+# IMAGE 24: THE PERFORMANCE (Spotlight)
+Sigrid Lindqvist stepping into a single spotlight, audience hidden in darkness. **She wears a dramatic, hooded black matte crepe gown with a single long sleeve and a sweeping train, the hood partially obscuring her platinum waves.**
+
+# IMAGE 25: THE PERFORMANCE (Staircase)
+Descending a monumental staircase framed by red velvet curtains. **She wears a breathtaking, pale silver sequin gown with a plunging V-neck and a thigh-high slit, the sequins shimmering like morning frost.**
+
+# IMAGE 26: THE PERFORMANCE (Chandelier)
+Luxury performance sequence beneath chandeliers and stage lights. **She wears a stunning, deep-emerald green velvet gown with a dramatic off-the-shoulder neckline and a fitted, fishtail silhouette.**
+
+# IMAGE 27: THE PERFORMANCE (Silhouette)
+Dancing silhouette against illuminated theatre backdrop. **She wears a floating, sheer black chiffon cape-dress with long, flowing sleeves, creating a ghost-like silhouette against the golden backdrop.**
+
+# IMAGE 28: THE PERFORMANCE (Intensity)
+Fashion performance at peak emotional intensity. **She wears a severe, razor-sharp black tuxedo dress (a jacket merged into a minidress) with a bare neckline and dramatic peak lapels.**
+
+# IMAGE 29: THE PERFORMANCE (Confetti)
+Golden confetti drifting through spotlight beams. **She wears a high-necked, long-sleeved gown in champagne-gold liquid silk, the confetti catching in her platinum waves.**
+
+# IMAGE 30: THE PERFORMANCE (Champagne Tower)
+Champagne tower surrounded by elegant guests. **She wears a sophisticated, cream-coloured silk blouse with a dramatic bow at the neck, tucked into high-waisted black wide-leg satin trousers.**
+
+# IMAGE 31: THE PERFORMANCE (Maximum Glamour)
+Cabaret glamour at maximum intensity. **She wears a show-stopping, fully beaded fringe dress in jet-black and gold, the fringe swaying with every subtle movement under the stage lights.**
+
+# IMAGE 32: THE PERFORMANCE (Applause)
+Standing center stage as applause erupts around her. **She wears a pure white, Grecian-style draped gown with a single gold shoulder clasp, her expression holding both triumph and melancholy.**
+
+# IMAGE 33: THE PERFORMANCE (Intermission)
+Final spotlight portrait before intermission. **She wears a luxurious, ivory silk kimono-style robe embroidered with delicate gold thread, loosely tied over a black lace slip dress.**
+
+---
+END OF FILE 3

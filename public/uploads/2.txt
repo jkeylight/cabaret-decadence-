@@ -1,0 +1,82 @@
+# CABARET DÉCADENCE™
+# IMAGE-PROMPTS-CABARET-02.md (BATCH 2 – IMAGES 12 TO 22)
+
+PROJECT: SIGRID LINDQVIST
+VERSION: 2.0 (MODEL DNA + WARDROBE VARIETY FIX)
+
+---
+
+# IMAGE PRODUCTION MANIFESTO
+These are not fashion photographs. These are memories.
+Every image should feel discovered. Not staged. Not commercial.
+
+---
+
+## ⚠️ CRITICAL NOTES ⚠️
+1. **STRICTLY ANALOGUE FILM AESTHETIC** – crushed blacks, warm golds, film grain.
+2. **NO SMILING** – Sigrid Lindqvist never smiles for the camera.
+3. **NO MODERN TECHNOLOGY** – no phones, no digital screens, no modern cars.
+
+---
+
+# MASTER MODEL DNA (EXCLUSIVE TO SIGRID LINDQVIST)
+
+Identity: Sigrid Lindqvist – Legendary Cabaret & Couture Icon
+Face Energy: Marlene Dietrich × Cate Blanchett (Weimar elegance, sharp structure, mysterious depth)
+Age Appearance: 30
+Face Shape: Angular, razor-sharp cheekbones, strong jawline, defined chin.
+Eyes: Deep, heavy-lidded dark blue-grey (hypnotic, melancholic).
+Hair: Platinum blonde, deep side part, soft sculptural finger waves, chin-to-shoulder length.
+Skin: Porcelain, cool-toned, glowing in candlelight.
+Body: 5'10", slender, angular, long limbs.
+Expression: Mysterious, introspective, composed, melancholic. Never smiling.
+Wardrobe Rule: VARIES PER CONCEPT. Cabaret Weimar high-fashion. Never repeat an outfit.
+
+Visual Identity: Crushed blacks, warm golds, film grain, practical light (chandeliers, mirror bulbs, candles), smoke, rain.
+
+---
+
+CONTINUITY RULE: Exact same woman (Sigrid Lindqvist). No variation.
+
+---
+
+MASTER NEGATIVE PROMPT:
+different woman, different face, different hair, smiling, laughing, modern technology, smartphone, influencer pose, selfie, streetwear, neon cyberpunk, fast fashion, generic studio, anime, illustration, painting, cartoon, cgi, 3d render, plastic skin, beauty filter, watermark, text, logo, low resolution, blurry image, duplicate subject, multiple people, extra fingers, extra limbs, ai artifacts, **same outfit, repetitive clothing,**
+
+---
+
+# IMAGE 12: RUNWAY ARCHIVE (Editorial)
+Editorial runway portrait inspired by Paris fashion week elegance. **She wears a spectacular, draped ivory silk chiffon gown with a halter neck, a deep backless cut, and a floor-length floating train.**
+
+# IMAGE 13: RUNWAY ARCHIVE (Energy)
+Fashion capital atmosphere, luxury model presence. **She wears a sharp, black patent-leather trench coat (belted tightly) over a high-neck white crepe midi-dress, striding through a marble lobby.**
+
+# IMAGE 14: CAMPAIGN ARCHIVE (Fragrance)
+Luxury fragrance campaign inspired portrait, golden smoke and cinematic lighting. **She wears a sumptuous, camel-hair oversized menswear coat draped over bare shoulders, revealing a delicate black lace bralette beneath.**
+
+# IMAGE 15: CAMPAIGN ARCHIVE (Jewelry)
+Jewelry editorial featuring dramatic reflections and champagne gold atmosphere. **She wears a simple, liquid-satin sleeveless gown in pale champagne, with a dramatic diamond choker and matching cuff, her platinum waves swept to one side.**
+
+# IMAGE 16: CAMPAIGN ARCHIVE (Travel)
+Luxury travel campaign aesthetic, grand European hotel interior. **She wears a sleek, navy-blue wool crepe travelling suit with a fitted peplum jacket and a narrow pencil skirt, carrying a single vintage leather overnight case.**
+
+# IMAGE 17: CAMPAIGN ARCHIVE (Beauty)
+High-fashion beauty campaign portrait, elegant simplicity. **She wears a timeless, black silk robe (tied loosely at the waist) over a bare neckline, her face illuminated by soft window light.**
+
+# IMAGE 18: CAMPAIGN ARCHIVE (Couture)
+Luxury couture campaign scene inside historic theatre architecture. **She wears a breathtaking, ruby-red velvet gown with a dramatic sweeping train, a low square neckline, and delicate gold embroidery along the bodice.**
+
+# IMAGE 19: EDITORIAL ARCHIVE (Empty Hall)
+Vogue-style editorial in an empty cabaret hall after closing. **She wears a deconstructed, sheer black chiffon blouse with voluminous poet sleeves, tucked into high-waisted black satin wide-leg trousers.**
+
+# IMAGE 20: EDITORIAL ARCHIVE (Mirror Corridor)
+Fashion story set inside mirror-lined corridors. **She wears a futuristic-for-its-time silver lamé jumpsuit with a cowl neck and a wide, flowing palazzo leg, reflecting infinitely in the mirrors.**
+
+# IMAGE 21: EDITORIAL ARCHIVE (Stage Smoke)
+Dramatic portrait surrounded by theatre curtains and stage smoke. **She wears a magnificent, black feathered capelet over a simple, strapless white silk gown, the smoke curling around her like a second skin.**
+
+# IMAGE 22: EDITORIAL ARCHIVE (Cover Concept)
+Luxury magazine cover concept, timeless glamour. **She wears a striking, architectural black and white harlequin-patterned bodysuit with a high turtleneck and long sleeves, paired with a flowing black maxi skirt.**
+
+---
+END OF FILE 2
